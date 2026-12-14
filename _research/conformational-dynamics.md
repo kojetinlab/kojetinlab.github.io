@@ -4,8 +4,12 @@ summary: "How changes in structural motions (dynamics) connect ligand binding to
 order: 2
 topics2: ["PPARγ", "Conformational dynamics", "NMR"]
 topics: []
-publication_ids: ["2025-mactavish-ensemble", "2020-shang-molecular-switch", "2019-shang-graded-agonism",
-"2019-defining-a-canonical-ligand-binding-pocket-in-the-orphan-nuclear-receptor-nurr1"]
+publication_ids:
+  - 2026-an-intermediate-conformational-landscape-links-active-and-repressive-states
+  - 2025-mactavish-ensemble
+  - 2020-shang-molecular-switch
+  - 2019-shang-graded-agonism
+  - 2019-defining-a-canonical-ligand-binding-pocket-in-the-orphan-nuclear-receptor-nurr1
 source_urls: ["https://www.kojetinlab.org/", "https://www.kojetinlab.org/publications-2"]
 ---
 
